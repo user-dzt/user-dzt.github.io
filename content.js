@@ -43,7 +43,7 @@ window.HOMEPAGE = {
       internTitle:'💻 Internships',
       internText:'<strong><a href="https://www.tyjt-ai.com/" target="_blank" rel="noopener noreferrer">Tianyi Transportation Technology (天翼交通科技有限公司)</a></strong><br>Autonomous Driving Algorithm Intern',
       serviceTitle:'🖋️ Service',
-      serviceText:'<ul class="service-list"><li>Journal Reviewer:<ul><li><a href="https://ieee-itss.org/pub/t-iv/" target="_blank" rel="noopener noreferrer">IEEE Transactions on Intelligent Vehicles (T-IV)</a></li><li><a href="https://ieee-itss.org/pub/oj-its/" target="_blank" rel="noopener noreferrer">IEEE Open Journal of Intelligent Transportation Systems (OJ-ITS)</a></li><li><a href="https://xplorestaging.ieee.org/xpl/RecentIssue.jsp?punumber=6221037" target="_blank" rel="noopener noreferrer">IEEE Transactions on Human-Machine Systems (THMS)</a></li></ul></li></ul>',
+      serviceText:'<ul class="service-list"><li>Journal Reviewer:<ul><li><a href="https://ieee-itss.org/pub/t-iv/" target="_blank" rel="noopener noreferrer">IEEE Transactions on Intelligent Vehicles (T-IV)</a></li><li><a href="https://ieee-itss.org/pub/oj-its/" target="_blank" rel="noopener noreferrer">IEEE Open Journal of Intelligent Transportation Systems (OJ-ITS)</a></li><li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037" target="_blank" rel="noopener noreferrer">IEEE Transactions on Human-Machine Systems (THMS)</a></li></ul></li></ul>',
       backTop:'Back to top ↑',
       preparationTitle:'In Preparation'
     }
