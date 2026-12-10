@@ -45,7 +45,8 @@ window.HOMEPAGE = {
       serviceTitle:'🖋️ Service',
       serviceText:'<ul class="service-list"><li>Journal Reviewer:<ul><li><a href="https://ieee-itss.org/pub/t-iv/" target="_blank" rel="noopener noreferrer">IEEE Transactions on Intelligent Vehicles (T-IV)</a></li><li><a href="https://ieee-itss.org/pub/oj-its/" target="_blank" rel="noopener noreferrer">IEEE Open Journal of Intelligent Transportation Systems (OJ-ITS)</a> <span class="pub-index">JCR Q2 · IF 4.6</span></li><li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037" target="_blank" rel="noopener noreferrer">IEEE Transactions on Human-Machine Systems (THMS)</a> <span class="pub-index">JCR Q2 · IF 4.4</span></li><li><a href="https://www.embs.org/jbhi/" target="_blank" rel="noopener noreferrer">IEEE Journal of Biomedical and Health Informatics (JBHI)</a> <span class="pub-index">JCR Q1 · IF 7.7</span></li></ul></li></ul>',
       backTop:'Back to top ↑',
-      preparationTitle:'In Preparation'
+      preparationTitle:'In Preparation',
+      minorRevisionTitle:'Accept after Minor Revision'
     }
   },
   underReview: [
@@ -55,7 +56,7 @@ window.HOMEPAGE = {
     {title:'Road crashes depart from mobility-based predictions during the Spring Festival and in rain',authors:['Dong Z.','Qi G.','Ma J.','Guan W.'],corresponding:[1],status:'submitted'},
     {title:'EEG-informed Distraction-aware Car-following Simulation of Mixed Human-driven and Automated Traffic',authors:['Dong Z.','Qi G.','Zheng S.-T.','Li J.','Xu H.','Jiang R.','Guan W.'],corresponding:[1]},
     {title:'EAPF-Net: EEG-Anchored Physiological Fusion with Feature-Wise Modulation for Driver-State Recognition Across Manual and Automated Driving',authors:['Dong Z.','Qi G.','Zheng S.-T.','Jiang R.','Guan W.','He Z.'],corresponding:[1,4]},
-    {title:'From Coarse Distraction Detection to Mode-Aware Driver-State Recognition: Multimodal Physiological Evidence from Real-World Manual and Automated Driving',authors:['Dong Z.','Qi G.','Zheng S.-T.','Jiang R.','Guan W.'],corresponding:[1,4],journal:'Accident Analysis & Prevention',short:'AAP',cover:'paper-aap-2026.png',jcr:'Q1',impactFactor:'7.4'}
+    {title:'From Coarse Distraction Detection to Mode-Aware Driver-State Recognition: Multimodal Physiological Evidence from Real-World Manual and Automated Driving',authors:['Dong Z.','Qi G.','Zheng S.-T.','Jiang R.','Guan W.'],corresponding:[1,4],journal:'Accident Analysis & Prevention',short:'AAP',cover:'paper-aap-2026.png',jcr:'Q1',impactFactor:'7.4',status:'minor'}
   ],
   publications: [
     {year:'2026',short:'IEEE T-ITS',title:'Toward Reliable Car-Following Behavior Prediction: EEG-Enhanced Uncertainty Quantification',authors:['Dong Z.','Qi G.','Hao Y.','Zhao S.','Guan W.','He Z.'],corresponding:[1,4],journal:'IEEE Transactions on Intelligent Transportation Systems',details:'',doi:'10.1109/TITS.2026.3757026',selected:true,cover:'paper-ieee-t-its-2026.jpg',jcr:'Q1',impactFactor:'9.1'},
