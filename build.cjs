@@ -49,11 +49,14 @@ function replaceBlock(name,value){
 }
 replaceBlock('SELECTED_PUBLICATIONS',selectedHTML);
 replaceBlock('COMPLETE_PUBLICATIONS',allHTML);
-// underReview holds every unpublished manuscript; status 'submitted' / 'preparation' moves one to
-// the Submitted / In Preparation list, no status means Under Review.
+// underReview holds every unpublished manuscript; status 'minor' / 'submitted' / 'preparation' moves one to
+// the Accept after Minor Revision / Submitted / In Preparation list, no status means Under Review.
 const manuscript=label=>p=>'<li><div>'+escape(p.title)+'</div><div class="authors">'+authors(p)+' · <em>'+label+'</em></div></li>';
-const statusOf=p=>p.status==='submitted'||p.status==='preparation'?p.status:'review';
+const statusOf=p=>['minor','submitted','preparation'].includes(p.status)?p.status:'review';
 const manuscripts=(status,label)=>(data.underReview||[]).filter(p=>statusOf(p)===status).map(manuscript(label)).join('\n');
+// The editor adds this section on its first save; until then the marker may be missing if no paper needs it.
+const minor=manuscripts('minor','Accept after Minor Revision');
+if(minor||html.includes('<!-- ACCEPT_MINOR -->'))replaceBlock('ACCEPT_MINOR',minor);
 replaceBlock('UNDER_REVIEW',manuscripts('review','Under Review'));
 replaceBlock('SUBMITTED',manuscripts('submitted','Submitted'));
 replaceBlock('IN_PREPARATION',manuscripts('preparation','In Preparation'));
